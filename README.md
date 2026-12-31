@@ -2,7 +2,7 @@
 
 A personal portfolio website built with vanilla HTML, CSS, and JavaScript. Showcases projects, certificates, and skills with a responsive layout and dark/light mode support.
 
-🌐 **Live Site:** [panth0102.github.io/my-portfolio](https://panth0102.github.io/my-portfolio/)
+🌐 **Live Site:** [https://panth0102.github.io/Portfolio-Website/](https://panth0102.github.io/Portfolio-Website/)
 
 ---
 
